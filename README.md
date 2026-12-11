@@ -51,4 +51,4 @@ See [`matcha-agent/SKILL.md`](matcha-agent/SKILL.md) for the full workflow and e
 
 ## License
 
-MIT
+Apache-2.0
