@@ -1,0 +1,27 @@
+{
+  "name": "matcha-marketplace",
+  "owner": {
+    "name": "Powerss1",
+    "url": "https://github.com/Powerss1"
+  },
+  "metadata": {
+    "description": "Matcha Search agent tooling: visible-browser skill, bridge CLI and MCP server for Claude Code and other agents.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "matcha-agent",
+      "source": "./matcha-agent",
+      "description": "Drive the user's visible Matcha Search browser through its local agent bridge (tabs, clicks, fills, screenshots; sensitive steps wait for in-browser approval).",
+      "version": "1.0.1",
+      "author": {
+        "name": "Powerss1",
+        "url": "https://github.com/Powerss1"
+      },
+      "homepage": "https://github.com/Powerss1/matcha-agent-skill",
+      "repository": "https://github.com/Powerss1/matcha-agent-skill",
+      "license": "Apache-2.0",
+      "keywords": ["browser", "automation", "agent", "matcha-search", "webview2"]
+    }
+  ]
+}

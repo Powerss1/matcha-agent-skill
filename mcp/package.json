@@ -1,0 +1,25 @@
+{
+  "name": "matcha-agent-mcp",
+  "version": "1.0.0",
+  "description": "MCP stdio server that lets AI agents drive your visible Matcha Search browser window through its local loopback agent bridge.",
+  "private": true,
+  "type": "module",
+  "main": "matcha-mcp.mjs",
+  "bin": {
+    "matcha-agent-mcp": "matcha-mcp.mjs"
+  },
+  "scripts": {
+    "start": "node matcha-mcp.mjs"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "browser-automation",
+    "ai-agent",
+    "matcha-search"
+  ],
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=18"
+  }
+}
