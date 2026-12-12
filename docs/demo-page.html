@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Matcha Agent Demo</title>
+<style>
+  body { font-family: "Segoe UI", system-ui, sans-serif; margin: 0; background: #f4f8f5; color: #143427; }
+  header { background: #123b2a; color: #eafff3; padding: 18px 28px; }
+  header h1 { margin: 0; font-size: 22px; font-weight: 600; }
+  header p { margin: 6px 0 0; opacity: .8; font-size: 13px; }
+  main { padding: 28px; max-width: 560px; }
+  .card { background: #fff; border: 1px solid #d9e8de; border-radius: 12px; padding: 20px 22px; margin-bottom: 18px; }
+  label { display: block; font-size: 12px; font-weight: 600; letter-spacing: .04em; text-transform: uppercase; color: #4c6b5c; margin-bottom: 6px; }
+  input[type="text"] { width: 100%; box-sizing: border-box; padding: 10px 12px; border: 1px solid #bcd4c5; border-radius: 8px; font-size: 15px; }
+  button { background: #1f8f5f; color: #fff; border: 0; border-radius: 8px; padding: 11px 22px; font-size: 15px; font-weight: 600; cursor: pointer; }
+  button:hover { background: #177a50; }
+  #out { margin-top: 14px; font-size: 15px; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Matcha Agent Bridge - live demo page</h1>
+  <p>Every agent action below happens in this visible window. Sensitive steps pause for approval.</p>
+</header>
+<main>
+  <div class="card">
+    <label for="name">Your name</label>
+    <input id="name" type="text" placeholder="Type something...">
+    <div id="out"></div>
+  </div>
+  <div class="card">
+    <button id="send" type="button">Send greeting</button>
+  </div>
+</main>
+<script>
+  document.getElementById('send').addEventListener('click', function () {
+    var v = document.getElementById('name').value || 'stranger';
+    document.getElementById('out').textContent = 'Hello, ' + v + '! This page was driven by an AI agent in your visible Matcha window.';
+  });
+</script>
+</body>
+</html>

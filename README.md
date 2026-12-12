@@ -7,6 +7,8 @@
 
 An AI-agent skill that lets your assistant drive [**Matcha Search**](https://powerss1.github.io/matcha-search-releases/) — the privacy-first Windows browser — through its local **Agent Bridge**. Every action runs **visibly in your own Matcha window**: you watch the agent work, approve sensitive steps in the browser, and stop it at any time. No headless browser, no cloud relay, no remote control.
 
+![Live demo: the agent fills the greeting form, pauses for in-browser approval, and the greeting appears](docs/demo-agent.gif)
+
 ![Agent driving Matcha Search with the live banner](docs/demo-banner-window.png)
 
 Works with any agent runtime that supports skills — **Claude Code, Qoder, Codex, Cursor, OpenClaw, Hermes** and more. The skill is just Markdown instructions plus a zero-dependency Node.js CLI: no `npm install`, nothing to build.
