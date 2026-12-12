@@ -35,7 +35,6 @@ function candidateExes() {
   if (process.env.MATCHA_EXE) candidates.push(process.env.MATCHA_EXE);
   const local = process.env.LOCALAPPDATA || join(homedir(), 'AppData', 'Local');
   candidates.push(join(local, 'Programs', 'Matcha Search', 'MatchaSearch.exe'));
-  candidates.push('C:\\Users\\seker\\Documents\\Matcha-Search\\src\\MatchaSearch.App\\bin\\Release\\net9.0-windows\\MatchaSearch.exe');
   candidates.push(join(homedir(), 'Documents', 'Matcha-Search', 'src', 'MatchaSearch.App', 'bin', 'Release', 'net9.0-windows', 'MatchaSearch.exe'));
   return candidates;
 }

@@ -1,6 +1,7 @@
 ---
 name: matcha-agent
 description: Drive the user's visible Matcha Search browser through its local agent bridge. Use when the user asks to open, inspect, navigate, click, fill or screenshot websites in Matcha Search, or when browser work should stay visible in the user's own Matcha window instead of a headless/hidden browser.
+allowed-tools: Bash, Read
 ---
 
 # Matcha Agent

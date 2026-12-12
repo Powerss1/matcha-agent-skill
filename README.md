@@ -1,5 +1,8 @@
 # matcha-agent-skill
 
+[![ClawHub](https://img.shields.io/badge/ClawHub-matcha--agent-1f8f5f?style=flat-square)](https://clawhub.ai/powerss1/skills/matcha-agent)
+[![License](https://img.shields.io/badge/license-Apache--2.0-blue?style=flat-square)](LICENSE)
+
 An AI-agent skill that lets your assistant drive **Matcha Search** — the privacy-first browser for Windows — through its local **Agent Bridge**. Every action runs visibly in your own Matcha window: you watch the agent work, approve sensitive steps, and can stop it at any time.
 
 Works with any agent runtime that supports skills (Claude Code, Qoder, Codex, Cursor, …). The skill is just Markdown instructions plus a zero-dependency Node.js CLI.
